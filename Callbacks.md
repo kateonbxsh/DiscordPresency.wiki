@@ -12,5 +12,5 @@ discord_set_callback_function_<event_name>(callbackFunction: function<any[], voi
 List of events and their respective function parameter 
 
 | Event    | Corresponding Function | Callback function type |
-| -------- | ------- |
+| -------- | ------- | ------ |
 | Presence Update  | `discord_set_callback_function_presence_update` | `function(success: boolean) => void` |
