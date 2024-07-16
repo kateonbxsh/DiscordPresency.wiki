@@ -11,24 +11,26 @@ to create a presence
 Now you can use the built-in functions to edit it:
 
 ```ts
-presence.setText(details: String, state: String)
+presence.setText(details: string, state: string)
 ```
 to set details and state of your presence
 
 ```ts
-presence.setParty(partyID: String, partySize: Integer, partyMax: Integer)
+presence.setParty(partyID: string, partySize: number, partyMax: number)
 ``` 
 to setup party details
 
 ```ts
-presence.setImageInfo(smallImageAsset: String, largeImageAsset: String, smallImageText: String, largeImageText: String)
+presence.setImageInfo(smallImageAsset: string, largeImageAsset: string, smallImageText: string, largeImageText: string)
 ``` 
 to setup image assets and their text, to disable one of the images, set the asset to ""
 
 ```ts
-presence.setTimestamp(timestampType: Const, timestampValue: Integer)
+presence.setTimestamp(timestampType: DISCORDTIMESTAMP, timestampValue: number)
 ``` 
-to set time displayed as "Elapsed" or "Remaining", **timestampType** must be one of the constants `DISCORDTIMESTAMP.startTime` or `DISCORDTIMESTAMP.endTime`, **timestampValue** must be a UNIX timestamp, use discord_timestamp_now() for reference
+to set time displayed as "Elapsed" or "Remaining" 
+- `timestampType` must be one of the enum `DISCORDTIMESTAMP.startTime` or `DISCORDTIMESTAMP.endTime`
+- `timestampValue` must be a UNIX timestamp, use `discord_timestamp_now()` for reference
 
 ```ts
 presence.setSecrets(joinSecret: String, spectateSecret: String, matchSecret: String)
@@ -45,6 +47,6 @@ presence.clearSecrets();
 ```
 
 > *Auto-Update functionality: * If you wish to push your presence to Discord every time you edit the struct, you can set the Auto-Update to `true` 
-> ```ts
+```ts
 presence.setAutoUpdate(autoUpdate: Boolean)
 ```
