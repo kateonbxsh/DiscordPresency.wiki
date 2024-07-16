@@ -46,7 +46,7 @@ presence.clearImages();
 presence.clearSecrets();
 ```
 
-> *Auto-Update functionality: * If you wish to push your presence to Discord every time you edit the struct, you can set the Auto-Update to `true` 
+> *Auto-Update functionality:* If you wish to push your presence to Discord every time you edit the struct, you can set the Auto-Update to `true` 
 ```ts
 presence.setAutoUpdate(autoUpdate: Boolean)
 ```
