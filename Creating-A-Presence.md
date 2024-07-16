@@ -2,7 +2,8 @@ Once you're ready, you will need to create the presence you want and customize i
 
 The way to do that is to create a struct and edit it, you can as many presences as you want!
 
-Use: ```js
+Use: 
+```js
 var presence = new DiscordPresence();
 ``` to create a presence
 
@@ -28,7 +29,8 @@ presence.setTimestamp(timestampType: Const, timestampValue: Integer)
 presence.setSecrets(joinSecret: String, spectateSecret: String, matchSecret: String)
 ``` *unique hashed strings used for "Ask to Join" and "Spectate" functionalities*
 
-**Clearing:** ```css
+**Clearing:** 
+```css
 presence.clearText()
 presence.clearTimestamps()
 presence.clearParty();
@@ -36,6 +38,7 @@ presence.clearImages();
 presence.clearSecrets();
 ``` *clear data from your presence*
 
-> *Auto-Update functionality: * If you wish to push your presence to Discord every time you edit the struct, you can set the Auto-Update to `true` ```cr
+> *Auto-Update functionality: * If you wish to push your presence to Discord every time you edit the struct, you can set the Auto-Update to `true` 
+> ```cr
 presence.setAutoUpdate(autoUpdate: Boolean)
 ```
