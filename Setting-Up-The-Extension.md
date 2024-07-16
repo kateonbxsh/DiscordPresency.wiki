@@ -14,7 +14,7 @@ In the package you will find an object called `obj_DiscordHandler` that already 
 
 Once you have it there (or made your own object that calls those functions and that is always there), you now need to tell Discord which app you're using, so head over to your Developers Portal, grab your Application ID, and throw that into:
 
-```cr
+```ts
 discord_initialize(ApplicationID: String)
 ```
 
