@@ -1,11 +1,11 @@
 <p><a href="https://github.com/kateonbxsh/DiscordPresency/wiki"><strong>Home</strong></a></p>
-<hr>
+
 <p><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/Getting-Started"><strong>Getting Started</strong></a></p>
 <p><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/Setting-Up-The-Extension"><strong>Setting Up The Extension</strong></a></p>
 <p><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/Creating-A-Presence"><strong>Creating A Presence</strong></a></p>
 <p><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/Pushing-A-Presence"><strong>Pushing A Presence</strong></a></p>
 <p><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/Callbacks"><strong>Callbacks</strong></a></p>
-<hr>
+
 <details><summary><strong>Docs</strong></summary>
 <ul>
 <li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/discord_initialize">discord_initialize</a></li>
