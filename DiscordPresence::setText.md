@@ -1,5 +1,5 @@
 ```ts
-function setText(details: string, state: string)
+function setText(details: string, state: string): void
 ```
 Updates the texts field of the presence.
 
