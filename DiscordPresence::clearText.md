@@ -1,4 +1,4 @@
 ```ts
-function clearText()
+function clearText(): void
 ```
 Clears text info from the presence
