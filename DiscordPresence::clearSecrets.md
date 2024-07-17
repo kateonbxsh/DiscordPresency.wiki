@@ -1,4 +1,4 @@
 ```ts
-function clearSecrets()
+function clearSecrets(): void
 ```
 Clears secret info from the presence
