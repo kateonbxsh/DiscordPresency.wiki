@@ -1,5 +1,5 @@
 ```ts
-presence.setTimestamp(timestampType: DISCORDTIMESTAMP, timestampValue: number)
+function setTimestamp(timestampType: DISCORDTIMESTAMP, timestampValue: number)
 ```
 
 `timestampType`: the type of the timestamp, use the `enum DISCORDTIMESTAMP`
