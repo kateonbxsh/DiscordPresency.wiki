@@ -1,5 +1,5 @@
 ```ts
-function discord_initialize(ApplicationID: string)
+function discord_initialize(ApplicationID: string): void
 ```
 Initializes the extension and connects to Discord (if Discord is running, if it is not, it will be ready to connect as soon as a Discord instance is available).
 
