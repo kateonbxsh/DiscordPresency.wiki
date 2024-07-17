@@ -11,7 +11,7 @@
 <li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/discord_initialize">discord_initialize</a></li>
 <li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/discord_update_presence">discord_update_presence</a></li>
 <li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/discord_timestamp_now">discord_timestamp_now</a></li>
-<li><details><summary>DiscordPresence</summary><ul>
+<details><summary>DiscordPresence</summary><ul>
 <li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::new">Constructor</a></li>
 <li>Methods</li>
 <li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::setText">setText</a></li>
@@ -27,7 +27,7 @@
 <li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::clearImages">clearImages</a></li>
 </ul>
 </details>
-</li>
+
 <li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/discord_set_callback_function_presence_update">discord_set_callback_function_presence_update</a></li>
 </ul>
 </details>
