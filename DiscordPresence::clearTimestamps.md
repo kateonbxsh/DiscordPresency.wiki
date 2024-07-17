@@ -1,4 +1,4 @@
 ```ts
-function clearTimestamps()
+function clearTimestamps(): void
 ```
 Clears timestamp info from the presence
