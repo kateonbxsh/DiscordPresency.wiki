@@ -1,5 +1,5 @@
 ```ts
-function setTimestamp(timestampType: DISCORDTIMESTAMP, timestampValue: number)
+function setTimestamp(timestampType: DISCORDTIMESTAMP, timestampValue: number): void
 ```
 
 `timestampType`: the type of the timestamp, use the `enum DISCORDTIMESTAMP`
