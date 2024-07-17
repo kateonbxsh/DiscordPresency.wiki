@@ -1,5 +1,5 @@
 ```ts
-presence.setImageInfo(smallImageAsset: string, largeImageAsset: string, smallImageText: string, largeImageText: string)
+function setImageInfo(smallImageAsset: string, largeImageAsset: string, smallImageText: string, largeImageText: string)
 ```
 Updates the image info of the presence.
 
