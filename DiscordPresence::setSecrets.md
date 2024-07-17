@@ -1,5 +1,5 @@
 ```ts
-presence.setSecrets(joinSecret: string, spectateSecret: string, matchSecret: string)
+function setSecrets(joinSecret: string, spectateSecret: string, matchSecret: string)
 ```
 Set the hashed secrets for the "Ask to join" and "Spectate" functionality
 
