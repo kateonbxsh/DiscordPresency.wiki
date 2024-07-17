@@ -6,7 +6,7 @@
 <p><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/Pushing-A-Presence"><strong>Pushing A Presence</strong></a></p>
 <p><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/Callbacks"><strong>Callbacks</strong></a></p>
 
-<details><summary><strong>Docs</strong></summary>
+<details open><summary><strong>Docs</strong></summary>
 <ul>
 <li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/discord_initialize">discord_initialize</a></li>
 <li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/discord_update_presence">discord_update_presence</a></li>
