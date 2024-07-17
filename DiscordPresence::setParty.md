@@ -1,5 +1,5 @@
 ```ts
-presence.setParty(partyID: string, partySize: number, partyMax: number)
+function setParty(partyID: string, partySize: number, partyMax: number)
 ```
 Updates the party info of the presence.
 
