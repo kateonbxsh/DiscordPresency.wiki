@@ -1,36 +1,33 @@
-[**Home**](https://github.com/kateonbxsh/DiscordPresency/wiki)
-
-***
-
-[**Getting Started**](https://github.com/kateonbxsh/DiscordPresency/wiki/Getting-Started)
-
-[**Setting Up The Extension**](https://github.com/kateonbxsh/DiscordPresency/wiki/Setting-Up-The-Extension)
-
-[**Creating A Presence**](https://github.com/kateonbxsh/DiscordPresency/wiki/Creating-A-Presence)
-
-[**Pushing A Presence**](https://github.com/kateonbxsh/DiscordPresency/wiki/Pushing-A-Presence)
-
-[**Callbacks**](https://github.com/kateonbxsh/DiscordPresency/wiki/Callbacks)
-
-***
-
-**Docs**
-
-- [discord_initialize](https://github.com/kateonbxsh/DiscordPresency/wiki/discord_initialize)
-- [discord_update_presence](https://github.com/kateonbxsh/DiscordPresency/wiki/discord_update_presence)
-- [discord_timestamp_now](https://github.com/kateonbxsh/DiscordPresency/wiki/discord_timestamp_now)
-- DiscordPresence
-  - [Constructor](https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::new)
-  - Methods
-  - [setText](https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::setText)
-  - [setParty](https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::setParty)
-  - [setTimestamp](https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::setTimestamp)
-  - [setImageInfo](https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::setImageInfo)
-  - [setSecrets](https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::setSecrets)
-  - [setAutoUpdate](https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::setAutoUpdate)
-  - [clearText](https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::clearText)
-  - [clearTimestamps](https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::clearTimestamps)
-  - [clearSecrets](https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::clearSecrets)
-  - [clearParty](https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::clearParty)
-  - [clearImages](https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::clearImages)
-- [discord_set_callback_function_presence_update](https://github.com/kateonbxsh/DiscordPresency/wiki/discord_set_callback_function_presence_update)
+<p><a href="https://github.com/kateonbxsh/DiscordPresency/wiki"><strong>Home</strong></a></p>
+<hr>
+<p><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/Getting-Started"><strong>Getting Started</strong></a></p>
+<p><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/Setting-Up-The-Extension"><strong>Setting Up The Extension</strong></a></p>
+<p><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/Creating-A-Presence"><strong>Creating A Presence</strong></a></p>
+<p><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/Pushing-A-Presence"><strong>Pushing A Presence</strong></a></p>
+<p><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/Callbacks"><strong>Callbacks</strong></a></p>
+<hr>
+<details><summary><strong>Docs</strong></summary>
+<ul>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/discord_initialize">discord_initialize</a></li>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/discord_update_presence">discord_update_presence</a></li>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/discord_timestamp_now">discord_timestamp_now</a></li>
+<li><details><summary>DiscordPresence</summary><ul>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::new">Constructor</a></li>
+<li>Methods</li>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::setText">setText</a></li>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::setParty">setParty</a></li>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::setTimestamp">setTimestamp</a></li>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::setImageInfo">setImageInfo</a></li>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::setSecrets">setSecrets</a></li>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::setAutoUpdate">setAutoUpdate</a></li>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::clearText">clearText</a></li>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::clearTimestamps">clearTimestamps</a></li>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::clearSecrets">clearSecrets</a></li>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::clearParty">clearParty</a></li>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/DiscordPresence::clearImages">clearImages</a></li>
+</ul>
+</details>
+</li>
+<li><a href="https://github.com/kateonbxsh/DiscordPresency/wiki/discord_set_callback_function_presence_update">discord_set_callback_function_presence_update</a></li>
+</ul>
+</details>
