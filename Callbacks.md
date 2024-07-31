@@ -6,7 +6,7 @@ DiscordPresency offers the possibility to use callback functions that run after 
 
 You can supply the extension with callbacks using the following function
 ```ts
-discord_set_callback_function_<event_name>(callbackFunction: function<any[], void>)
+discord_set_callback_function_<event_name>(callbackFunction: Function<any[], void>)
 ```
 
 List of events and their respective function parameter 
